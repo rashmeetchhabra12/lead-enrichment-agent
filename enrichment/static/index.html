@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead Enrichment</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-content">
+      <div class="site-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div>
+        <h1>Lead enrichment</h1>
+        <p>Company research with citations from public sources.</p>
+      </div>
+    </div>
+  </header>
+  <main class="shell workspace">
+    <aside class="setup">
+      <form id="enrichment-form" class="panel" aria-label="Run enrichment">
+        <fieldset id="run-inputs">
+          <div class="form-heading">
+            <label for="domains">Company domains</label>
+            <p class="muted" id="domain-hint">Enter domains one per line or separated by commas.</p>
+          </div>
+          <textarea id="domains" rows="5" required aria-describedby="domain-hint" spellcheck="false" placeholder="example.com"></textarea>
+          <label class="option"><input id="crawl-only" type="checkbox"> Crawl sources only</label>
+          <button id="submit" type="submit">Run enrichment</button>
+        </fieldset>
+      </form>
+    </aside>
+    <section class="research" aria-labelledby="results-heading">
+      <div class="results-toolbar">
+        <h2 id="results-heading">Results</h2>
+        <button id="download" class="download" type="button" disabled>Download JSON</button>
+      </div>
+      <div id="run-status" class="panel run-status" hidden>
+        <p id="status" role="status"></p>
+        <progress id="run-progress" hidden value="0" max="1" aria-label="Domains processed"></progress>
+      </div>
+      <div id="empty-state" class="panel empty-state">
+        <h3>Start with a company domain</h3>
+        <p>Enter public company domains to compare their overviews, target audiences, contacts, and leadership. Open a company to review its sources. Export the completed run as JSON.</p>
+      </div>
+      <section id="comparison" class="panel comparison" aria-labelledby="comparison-heading" hidden>
+        <h3 id="comparison-heading">Company comparison</h3>
+        <p class="comparison-hint muted">Scroll the table to see every column.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="comparison-heading">
+          <table aria-labelledby="comparison-heading">
+            <thead>
+              <tr>
+                <th scope="col">Domain</th>
+                <th scope="col">Overview</th>
+                <th scope="col">Audience</th>
+                <th scope="col">Contacts</th>
+                <th scope="col">Leaders</th>
+                <th scope="col">LinkedIn</th>
+                <th scope="col">Quality</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <div id="results" aria-label="Company results"></div>
+    </section>
+  </main>
+</body>
+</html>

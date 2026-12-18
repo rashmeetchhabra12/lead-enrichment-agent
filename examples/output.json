@@ -1,0 +1,1795 @@
+{
+  "run_id": "28ba1b5cc4764d58afaea7679d39d346",
+  "started_at": "2026-12-18T08:14:21.695666Z",
+  "finished_at": "2026-12-18T08:16:40.565352Z",
+  "mode": "enrichment",
+  "search_enabled": true,
+  "budgets": {
+    "seconds_per_domain": 180,
+    "page_attempts": 8,
+    "page_retries": 2,
+    "initial_pages": 4,
+    "extraction_passes": 2,
+    "guessed_paths": 2,
+    "groq_calls": 8,
+    "groq_retries": 6,
+    "reserved_groq_tokens": 110000,
+    "max_output_tokens_per_groq_call": 1400,
+    "tavily_calls": 3,
+    "tavily_results_per_call": 4,
+    "tavily_retries": 1
+  },
+  "results": [
+    {
+      "domain": "postman.com",
+      "sources": [
+        {
+          "url": "https://www.postman.com/",
+          "title": "API engineering for your agents",
+          "source_type": "website",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.postman.com/company/about-postman/",
+          "title": "About Postman",
+          "source_type": "website",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.postman.com/customer-stories/anonymized/",
+          "title": "Building Products Manufacturer | Postman API Platform",
+          "source_type": "website",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.postman.com/company/contact-sales/",
+          "title": "Contact Our Sales Team & Get Started | Postman",
+          "source_type": "website",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.postman.com/product/",
+          "title": "Postman: API engineering for your agents",
+          "source_type": "website",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.postman.com/pricing/",
+          "title": "Plans & Pricing | Postman API Platform",
+          "source_type": "website",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.postman.com/about-postman",
+          "title": "About Postman",
+          "source_type": "search",
+          "publisher": "postman.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.zoominfo.com/executives/postman-inc/30949692",
+          "title": "List of Postman Executive and Leadership Team",
+          "source_type": "search",
+          "publisher": "zoominfo.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.zippia.com/postman-careers-139479/executives",
+          "title": "Postman CEO And Leadership: Executives and Demographics - Zippia",
+          "source_type": "search",
+          "publisher": "zippia.com",
+          "original_url": null
+        },
+        {
+          "url": "https://inc42.com/company/postman/people",
+          "title": "Postman Key People 2026 – Founders, CEO & CXOs",
+          "source_type": "search",
+          "publisher": "inc42.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.linkedin.com/in/abhinavasthana",
+          "title": "https://www.linkedin.com/in/abhinavasthana",
+          "source_type": "search",
+          "publisher": "linkedin.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.linkedin.com/in/abhinav-asthana",
+          "title": "Abhinav Asthana - Maharishi Dayanand Saraswati University, Ajmer",
+          "source_type": "search",
+          "publisher": "linkedin.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.linkedin.com/in/pankajk0791",
+          "title": "Pankaj Khandelwal - Postman | LinkedIn",
+          "source_type": "search",
+          "publisher": "linkedin.com",
+          "original_url": null
+        },
+        {
+          "url": "https://www.linkedin.com/in/srini-mahesh-c-1ab7a814a",
+          "title": "https://www.linkedin.com/in/srini-mahesh-c-1ab7a814a",
+          "source_type": "search",
+          "publisher": "linkedin.com",
+          "original_url": null
+        }
+      ],
+      "company": {
+        "identity": {
+          "display_name": "Postman",
+          "aliases": [
+            "Postman"
+          ],
+          "evidence": [
+            {
+              "source_url": "https://www.postman.com/company/about-postman/",
+              "quote": "About Postman",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          ]
+        },
+        "overview": {
+          "product": {
+            "text": "Postman is an API platform for building and using APIs.",
+            "evidence": {
+              "source_url": "https://www.postman.com/company/about-postman/",
+              "quote": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+              "section": "About Postman",
+              "source_type": "website",
+              "publisher": "postman.com",
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          "capabilities": {
+            "text": "It lets users find and reuse the APIs already in their org.",
+            "evidence": {
+              "source_url": "https://www.postman.com/",
+              "quote": "Find and reuse the APIs already in your org",
+              "section": "API engineering_ engineering for your agents / Equip your agents with pre-built skills / api-discovery",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          "text": "Postman is an API platform for building and using APIs. It lets users find and reuse the APIs already in their org."
+        },
+        "overview_fragments": [],
+        "target_audience": {
+          "text": "Join these companies and more than 50 million developers who are already building, running, and distributing APIs with Postman.",
+          "evidence": {
+            "source_url": "https://www.postman.com/customer-stories/anonymized/",
+            "quote": "Join these companies and more than 50 million developers who are already building, running, and distributing APIs with Postman.",
+            "section": "How a Salesforce Support Team Built a Monitoring and Automation Platform with Postman / Contact Enterprise sales",
+            "source_type": "website",
+            "publisher": null,
+            "original_url": null,
+            "feature_scope": null
+          },
+          "inferred": false,
+          "scope": "company",
+          "scope_label": null
+        },
+        "audience_segments": [
+          {
+            "text": "Join these companies and more than 50 million developers who are already building, running, and distributing APIs with Postman.",
+            "evidence": {
+              "source_url": "https://www.postman.com/customer-stories/anonymized/",
+              "quote": "Join these companies and more than 50 million developers who are already building, running, and distributing APIs with Postman.",
+              "section": "How a Salesforce Support Team Built a Monitoring and Automation Platform with Postman / Contact Enterprise sales",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "company",
+            "scope_label": null
+          },
+          {
+            "text": "Developers, QA engineers, API and platform teams, and security and governance teams use Postman, along with the coding agents they work with.",
+            "evidence": {
+              "source_url": "https://www.postman.com/product/",
+              "quote": "Developers, QA engineers, API and platform teams, and security and governance teams use Postman, along with the coding agents they work with. Common jobs include:",
+              "section": "API engineering for your agents / Who uses Postman and what they use it for",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "company",
+            "scope_label": null
+          },
+          {
+            "text": "A seven-person application support team uses Postman as a platform for operational visibility, automation, governance analysis, and reporting.",
+            "evidence": {
+              "source_url": "https://www.postman.com/customer-stories/anonymized/",
+              "quote": "Keeping that environment healthy, reliable, and secure falls to a seven-person application support team. Over the past several years, two of its senior engineers led an effort to change what Postman meant to the team: from a simple monitoring tool into a platform for operational visibility, automation, governance analysis, and reporting.",
+              "section": "How a Salesforce Support Team Built a Monitoring and Automation Platform with Postman / About",
+              "source_type": "website",
+              "publisher": "postman.com",
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": true,
+            "scope": "company",
+            "scope_label": null
+          },
+          {
+            "text": "Individuals building and testing APIs.",
+            "evidence": {
+              "source_url": "https://www.postman.com/pricing/",
+              "quote": "For individuals building and testing APIs",
+              "section": "Pricing built for how you work / Free",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "plan",
+            "scope_label": "Free"
+          },
+          {
+            "text": "Organizations building, managing, and distributing APIs at scale.",
+            "evidence": {
+              "source_url": "https://www.postman.com/pricing/",
+              "quote": "For organizations building, managing, and distributing APIs at scale",
+              "section": "Pricing built for how you work / Enterprise",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "plan",
+            "scope_label": "Enterprise"
+          },
+          {
+            "text": "Teams building and shipping APIs together.",
+            "evidence": {
+              "source_url": "https://www.postman.com/pricing/",
+              "quote": "For teams building and shipping APIs together",
+              "section": "Pricing built for how you work / Team",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "plan",
+            "scope_label": "Team"
+          },
+          {
+            "text": "Individuals who want to move faster with AI and automation.",
+            "evidence": {
+              "source_url": "https://www.postman.com/pricing/",
+              "quote": "For individuals who want to move faster with AI and automation",
+              "section": "Pricing built for how you work / Solo",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "plan",
+            "scope_label": "Solo"
+          }
+        ],
+        "contacts": [
+          {
+            "email": "info-jp@postman.com",
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "purpose": null,
+            "evidence": {
+              "source_url": "https://www.postman.com/company/about-postman/",
+              "quote": "info-jp@postman.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          {
+            "email": "info@postman.com",
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "purpose": null,
+            "evidence": {
+              "source_url": "https://www.postman.com/company/about-postman/",
+              "quote": "info@postman.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          {
+            "email": "help@postman.com",
+            "source_url": "https://www.postman.com/company/contact-sales/",
+            "purpose": null,
+            "evidence": {
+              "source_url": "https://www.postman.com/company/contact-sales/",
+              "quote": "help@postman.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          }
+        ],
+        "leadership": [
+          {
+            "name": "Abhinav Asthana",
+            "role": "CEO and co‑founder",
+            "relationship": "founder",
+            "evidence": {
+              "source_url": "https://www.postman.com/company/about-postman/",
+              "quote": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process.",
+              "section": "About Postman / The founders",
+              "source_type": "website",
+              "publisher": "postman.com",
+              "original_url": null,
+              "feature_scope": null
+            },
+            "corroboration": [],
+            "linkedin": null
+          }
+        ],
+        "confidence": {
+          "score": 0.86,
+          "evidence_quality": 0.86,
+          "field_completeness": 1,
+          "retrieval_quality": 0.88,
+          "missing_fields": [
+            "some LinkedIn profiles",
+            "some contact purposes"
+          ],
+          "explanation": "Core field completeness × (85% evidence strength + 15% retrieval quality). 4 of 4 core fields supported across 6 website pages. 1 recorded retrieval limitations. Evidence strength weights source type and attribution checks."
+        }
+      },
+      "error": null,
+      "warnings": [
+        "Current leadership could not be verified."
+      ],
+      "actions": [
+        {
+          "kind": "page",
+          "target": "https://postman.com/",
+          "reason": "Read the homepage and discover company links.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://www.postman.com/company/about-postman/",
+          "reason": "Follow a discovered link for early leadership evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://www.postman.com/customer-stories/anonymized/",
+          "reason": "Follow a discovered link for early leadership evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://www.postman.com/company/contact-sales/",
+          "reason": "Follow a discovered link for early contacts evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "extract",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Assess which fields are supported by the initial pages.",
+          "outcome": "validated fields merged"
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 1.",
+          "outcome": "The overview lacked two substantive claims supported by their citations."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 1.",
+          "outcome": "A proposed leader was omitted because the company association was unverified."
+        },
+        {
+          "kind": "audience",
+          "target": "https://www.postman.com/customer-stories/anonymized/",
+          "reason": "Collect audience segments with their original scope.",
+          "outcome": "2 supported segment(s) retained"
+        },
+        {
+          "kind": "page",
+          "target": "https://www.postman.com/product/",
+          "reason": "Follow a discovered link. Reassess missing or incomplete overview evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://www.postman.com/about",
+          "reason": "Try a bounded fallback path. Reassess missing or incomplete overview evidence.",
+          "outcome": "duplicate content skipped"
+        },
+        {
+          "kind": "page",
+          "target": "https://www.postman.com/team",
+          "reason": "Try a bounded fallback path. Reassess missing or incomplete leadership evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "search",
+          "target": "\"postman\" \"postman.com\" founders executive leadership",
+          "reason": "Find founder or leadership evidence absent from the first-party extraction.",
+          "outcome": "4 search records"
+        },
+        {
+          "kind": "extract",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Validate added pages and search corroboration against unresolved fields.",
+          "outcome": "validated fields merged"
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "The overview lacked two substantive claims supported by their citations."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "The audience description did not pass the evidence check."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "A proposed leader was omitted because the company association was unverified."
+        },
+        {
+          "kind": "audience",
+          "target": "https://www.postman.com/customer-stories/anonymized/",
+          "reason": "Collect audience segments with their original scope.",
+          "outcome": "7 supported segment(s) retained"
+        },
+        {
+          "kind": "search",
+          "target": "\"Abhinav Asthana\" \"postman\" site:linkedin.com/in",
+          "reason": "Find a profile for a company-associated person with no verified LinkedIn URL.",
+          "outcome": "4 search records"
+        },
+        {
+          "kind": "profile verification",
+          "target": "Abhinav Asthana",
+          "reason": "Check the indexed profile for both identity and company association.",
+          "outcome": "no unambiguous match"
+        },
+        {
+          "kind": "overview",
+          "target": "postman.com",
+          "reason": "Complete the overview from a substantive first-party statement.",
+          "outcome": "retained"
+        },
+        {
+          "kind": "stop",
+          "target": "postman.com",
+          "reason": "No further useful action within this run",
+          "outcome": "partial"
+        }
+      ],
+      "claim_reviews": [
+        {
+          "field": "product",
+          "proposed_text": "Postman is an API platform for building and using APIs.",
+          "evidence": {
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+            "section": "About Postman",
+            "source_type": "website",
+            "publisher": "postman.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            2,
+            2,
+            2
+          ],
+          "pass_number": 1,
+          "outcome": "Accepted with claim-level evidence."
+        },
+        {
+          "field": "capabilities",
+          "proposed_text": "The Postman API Platform delivers high productivity for developers, great quality for APIs, and airtight governance for organizations across the world.",
+          "evidence": {
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "The Postman API Platform delivers high productivity for developers, great quality for APIs, and airtight governance for organizations across the world.",
+            "section": "About Postman / The Postman API Platform",
+            "source_type": "website",
+            "publisher": "postman.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            2,
+            19,
+            19
+          ],
+          "pass_number": 1,
+          "outcome": "The proposed claim names a different company."
+        },
+        {
+          "field": "audience",
+          "proposed_text": "A seven‑person application support team uses Postman as a platform for operational visibility, automation, governance analysis, and reporting.",
+          "evidence": {
+            "source_url": "https://www.postman.com/customer-stories/anonymized/",
+            "quote": "Keeping that environment healthy, reliable, and secure falls to a seven-person application support team. Over the past several years, two of its senior engineers led an effort to change what Postman meant to the team: from a simple monitoring tool into a platform for operational visibility, automation, governance analysis, and reporting.",
+            "section": "How a Salesforce Support Team Built a Monitoring and Automation Platform with Postman / About",
+            "source_type": "website",
+            "publisher": "postman.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            3,
+            5,
+            5
+          ],
+          "pass_number": 1,
+          "outcome": "Accepted as an inference from the cited product task."
+        },
+        {
+          "field": "product",
+          "proposed_text": "Postman is an API platform for building and using APIs.",
+          "evidence": {
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+            "section": "About Postman",
+            "source_type": "website",
+            "publisher": "postman.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            2,
+            2,
+            2
+          ],
+          "pass_number": 2,
+          "outcome": "Accepted with claim-level evidence."
+        },
+        {
+          "field": "capabilities",
+          "proposed_text": "Postman helps teams design, test, document, monitor, and govern APIs in one connected system.",
+          "evidence": {
+            "source_url": "https://www.postman.com/product/",
+            "quote": "API client\nComprehensive API client",
+            "section": "API engineering for your agents / Postman platform capabilities / API client",
+            "source_type": "website",
+            "publisher": "postman.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            5,
+            9,
+            10
+          ],
+          "pass_number": 2,
+          "outcome": "The citation does not cover all parts of the claim."
+        },
+        {
+          "field": "audience",
+          "proposed_text": "Engineers use Postman monitors to track platform health, licensing utilization, security posture, and integration availability.",
+          "evidence": null,
+          "line_reference": [
+            3,
+            8,
+            9
+          ],
+          "pass_number": 2,
+          "outcome": "The reference does not resolve to a first-party citation."
+        }
+      ],
+      "limitations": [
+        "Search and site evidence did not establish additional company leadership."
+      ],
+      "usage": {
+        "model": "openai/gpt-oss-120b",
+        "attempts": [
+          {
+            "provider": "groq",
+            "status": "HTTP 200",
+            "elapsed_seconds": 2.012,
+            "retry": false,
+            "input_tokens": 2218,
+            "output_tokens": 469,
+            "total_tokens": 2687,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "tavily",
+            "status": "HTTP 200",
+            "elapsed_seconds": 0.441,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": 1
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 429",
+            "elapsed_seconds": 0.259,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 429",
+            "elapsed_seconds": 0.274,
+            "retry": true,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 200",
+            "elapsed_seconds": 1.636,
+            "retry": true,
+            "input_tokens": 3736,
+            "output_tokens": 461,
+            "total_tokens": 4197,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "tavily",
+            "status": "HTTP 200",
+            "elapsed_seconds": 0.435,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": 1
+          }
+        ],
+        "reserved_token_budget": 66597,
+        "pricing": {
+          "input_per_million": 0.33,
+          "cached_input_per_million": 0.17,
+          "output_per_million": 0.71,
+          "currency": "USD",
+          "checked": "2026-12-18",
+          "source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+          "basis": "Public list price. Unknown cached tokens use the uncached rate."
+        },
+        "search_pricing": {
+          "per_credit": 0.008,
+          "currency": "USD",
+          "basis": "Tavily pay-as-you-go",
+          "source": "https://docs.tavily.com/documentation/api-credits",
+          "checked": "2026-12-18"
+        },
+        "billing_plans": {
+          "groq": "free",
+          "tavily": "free"
+        },
+        "totals": {
+          "groq_calls": 4,
+          "groq_retries": 2,
+          "reported_input_tokens": 5954,
+          "reported_output_tokens": 930,
+          "reported_total_tokens": 6884,
+          "reported_cached_input_tokens": null,
+          "groq_calls_with_unknown_usage": 2,
+          "list_price_estimate_usd": 0.00262512,
+          "list_price_estimate_partial": true,
+          "free_plan_groq_charge_usd": 0,
+          "search_calls": 2,
+          "search_retries": 0,
+          "reported_search_credits": 2,
+          "search_list_price_estimate_usd": 0.016,
+          "search_calls_with_unknown_usage": 0,
+          "free_plan_search_charge_usd": 0
+        }
+      },
+      "started_at": "2026-12-18T08:14:23.133058Z",
+      "finished_at": "2026-12-18T08:15:00.891170Z",
+      "elapsed_seconds": 37.76,
+      "status": "partial",
+      "counts": {
+        "pages": 6,
+        "contacts": 3,
+        "leaders": 1,
+        "linkedin_profiles": 0
+      }
+    },
+    {
+      "domain": "supabase.com",
+      "sources": [
+        {
+          "url": "https://supabase.com/",
+          "title": "Supabase | The Postgres Development Platform",
+          "source_type": "website",
+          "publisher": "supabase.com",
+          "original_url": null
+        },
+        {
+          "url": "https://supabase.com/company",
+          "title": "One of the world's fastest-growing open source communities | Supabase",
+          "source_type": "website",
+          "publisher": "supabase.com",
+          "original_url": null
+        },
+        {
+          "url": "https://supabase.com/careers",
+          "title": "Careers | Supabase",
+          "source_type": "website",
+          "publisher": "supabase.com",
+          "original_url": null
+        },
+        {
+          "url": "https://supabase.com/support",
+          "title": "Help & Support | Supabase",
+          "source_type": "website",
+          "publisher": "supabase.com",
+          "original_url": null
+        },
+        {
+          "url": "https://supabase.com/contact-us",
+          "title": "Contact Us | Supabase",
+          "source_type": "website",
+          "publisher": "supabase.com",
+          "original_url": null
+        },
+        {
+          "url": "https://justraisedfunding.com/founders/tracy-lane-10311",
+          "title": "Tracy Lane, General Counsel at Supabase | JustRaised",
+          "source_type": "search",
+          "publisher": "justraisedfunding.com",
+          "original_url": null
+        },
+        {
+          "url": "https://komo.ai/directory/supabase",
+          "title": "What is Supabase? Profile, leadership & funding — Komo",
+          "source_type": "search",
+          "publisher": "komo.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://algoturk.com/brief/supabase-com",
+          "title": "Supabase — Funding, Competitors & Research Brief · AlgoTurk",
+          "source_type": "search",
+          "publisher": "algoturk.com",
+          "original_url": null
+        },
+        {
+          "url": "https://note.com/aiai742/n/n717553a357f6?hl=en",
+          "title": "The Story of the Supabase Founders and Their Journey from Inception to Today｜D_kun",
+          "source_type": "search",
+          "publisher": "note.com",
+          "original_url": null
+        }
+      ],
+      "company": {
+        "identity": {
+          "display_name": "Supabase",
+          "aliases": [
+            "Supabase"
+          ],
+          "evidence": [
+            {
+              "source_url": "https://supabase.com/",
+              "quote": "Supabase",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          ]
+        },
+        "overview": {
+          "product": {
+            "text": "Supabase is the Postgres development platform, built by developers for developers.",
+            "evidence": {
+              "source_url": "https://supabase.com/careers",
+              "quote": "Supabase is the Postgres development platform, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge",
+              "section": "Supabase Careers / What is Supabase",
+              "source_type": "website",
+              "publisher": "supabase.com",
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          "capabilities": {
+            "text": "It lets users add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+            "evidence": {
+              "source_url": "https://supabase.com/",
+              "quote": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+              "section": "Build in a weekend Scale to millions",
+              "source_type": "website",
+              "publisher": "supabase.com",
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          "text": "Supabase is the Postgres development platform, built by developers for developers. It lets users add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings."
+        },
+        "overview_fragments": [],
+        "target_audience": {
+          "text": "Developers who start their project with a Postgres database.",
+          "evidence": {
+            "source_url": "https://supabase.com/",
+            "quote": "Start your project with a Postgres database",
+            "section": "Build in a weekend Scale to millions",
+            "source_type": "website",
+            "publisher": null,
+            "original_url": null,
+            "feature_scope": null
+          },
+          "inferred": true,
+          "scope": "company",
+          "scope_label": null
+        },
+        "audience_segments": [
+          {
+            "text": "Developers who start their project with a Postgres database.",
+            "evidence": {
+              "source_url": "https://supabase.com/",
+              "quote": "Start your project with a Postgres database",
+              "section": "Build in a weekend Scale to millions",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": true,
+            "scope": "company",
+            "scope_label": null
+          }
+        ],
+        "contacts": [
+          {
+            "email": "abuse@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "purpose": "abuse",
+            "evidence": {
+              "source_url": "https://supabase.com/contact-us",
+              "quote": "abuse@supabase.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          {
+            "email": "help-events@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "purpose": "events",
+            "evidence": {
+              "source_url": "https://supabase.com/contact-us",
+              "quote": "help-events@supabase.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          {
+            "email": "legal@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "purpose": "legal",
+            "evidence": {
+              "source_url": "https://supabase.com/contact-us",
+              "quote": "legal@supabase.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          {
+            "email": "privacy@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "purpose": "privacy",
+            "evidence": {
+              "source_url": "https://supabase.com/contact-us",
+              "quote": "privacy@supabase.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          {
+            "email": "security@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "purpose": "security",
+            "evidence": {
+              "source_url": "https://supabase.com/contact-us",
+              "quote": "security@supabase.com",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          }
+        ],
+        "leadership": [],
+        "confidence": {
+          "score": 0.69,
+          "evidence_quality": 0.94,
+          "field_completeness": 0.75,
+          "retrieval_quality": 0.76,
+          "missing_fields": [
+            "leadership"
+          ],
+          "explanation": "Core field completeness × (85% evidence strength + 15% retrieval quality). 3 of 4 core fields supported across 5 website pages. 2 recorded retrieval limitations. Evidence strength weights source type and attribution checks."
+        }
+      },
+      "error": null,
+      "warnings": [
+        "Company leadership could not be verified."
+      ],
+      "actions": [
+        {
+          "kind": "page",
+          "target": "https://supabase.com/",
+          "reason": "Read the homepage and discover company links.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://supabase.com/company",
+          "reason": "Follow a discovered link for early leadership evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://supabase.com/careers",
+          "reason": "Follow a discovered link for early leadership evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://supabase.com/support",
+          "reason": "Follow a discovered link for early contacts evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "extract",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Assess which fields are supported by the initial pages.",
+          "outcome": "validated fields merged"
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 1.",
+          "outcome": "The audience description did not pass the evidence check."
+        },
+        {
+          "kind": "audience",
+          "target": "https://supabase.com/",
+          "reason": "Collect audience segments with their original scope.",
+          "outcome": "1 supported segment(s) retained"
+        },
+        {
+          "kind": "page",
+          "target": "https://supabase.com/contact-us",
+          "reason": "Follow a discovered link. Reassess missing or incomplete contacts evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://supabase.com/team",
+          "reason": "Try a bounded fallback path. Reassess missing or incomplete leadership evidence.",
+          "outcome": "Page returned HTTP 404."
+        },
+        {
+          "kind": "search",
+          "target": "\"supabase\" \"supabase.com\" founders executive leadership",
+          "reason": "Find founder or leadership evidence absent from the first-party extraction.",
+          "outcome": "4 search records"
+        },
+        {
+          "kind": "extract",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Validate added pages and search corroboration against unresolved fields.",
+          "outcome": "validated fields merged"
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "The overview lacked two substantive claims supported by their citations."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "The audience description did not pass the evidence check."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "A proposed leader was omitted because the company association was unverified."
+        },
+        {
+          "kind": "stop",
+          "target": "supabase.com",
+          "reason": "No further useful action within this run",
+          "outcome": "partial"
+        }
+      ],
+      "claim_reviews": [
+        {
+          "field": "product",
+          "proposed_text": "Supabase is the Postgres development platform, built by developers for developers.",
+          "evidence": {
+            "source_url": "https://supabase.com/careers",
+            "quote": "Supabase is the Postgres development platform, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge",
+            "section": "Supabase Careers / What is Supabase",
+            "source_type": "website",
+            "publisher": "supabase.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            3,
+            22,
+            22
+          ],
+          "pass_number": 1,
+          "outcome": "Accepted with claim-level evidence."
+        },
+        {
+          "field": "capabilities",
+          "proposed_text": "Supabase adds Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+          "evidence": {
+            "source_url": "https://supabase.com/",
+            "quote": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+            "section": "Build in a weekend Scale to millions",
+            "source_type": "website",
+            "publisher": "supabase.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            1,
+            3,
+            3
+          ],
+          "pass_number": 1,
+          "outcome": "Accepted with claim-level evidence."
+        },
+        {
+          "field": "audience",
+          "proposed_text": "Supabase is built by developers for developers.",
+          "evidence": {
+            "source_url": "https://supabase.com/careers",
+            "quote": "Supabase is the Postgres development platform, built by developers for developers. Supabase adds auth, realtime, storage, restful APIs, and edge",
+            "section": "Supabase Careers / What is Supabase",
+            "source_type": "website",
+            "publisher": "supabase.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            3,
+            22,
+            22
+          ],
+          "pass_number": 1,
+          "outcome": "The proposal needs a named audience and a concrete task."
+        },
+        {
+          "field": "product",
+          "proposed_text": "Supabase is the Postgres development platform, built by developers for developers, adding authentication, data APIs, edge functions, realtime data, storage, and vector embeddings.",
+          "evidence": {
+            "source_url": "https://supabase.com/",
+            "quote": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+            "section": "Build in a weekend Scale to millions",
+            "source_type": "website",
+            "publisher": "supabase.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            1,
+            3,
+            3
+          ],
+          "pass_number": 2,
+          "outcome": "The citation does not cover all parts of the claim."
+        },
+        {
+          "field": "capabilities",
+          "proposed_text": "Supabase enables developers to add authentication, generate instant REST APIs, run edge functions, stream realtime data, store files, and leverage vector embeddings on top of a Postgres database.",
+          "evidence": {
+            "source_url": "https://supabase.com/",
+            "quote": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+            "section": "Build in a weekend Scale to millions",
+            "source_type": "website",
+            "publisher": "supabase.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            1,
+            3,
+            3
+          ],
+          "pass_number": 2,
+          "outcome": "Retained a revalidated subset. Original check: The citation does not cover all parts of the claim."
+        },
+        {
+          "field": "audience",
+          "proposed_text": "Supabase is designed for developers who need a comprehensive backend platform to build and scale applications quickly.",
+          "evidence": {
+            "source_url": "https://supabase.com/",
+            "quote": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+            "section": "Build in a weekend Scale to millions",
+            "source_type": "website",
+            "publisher": "supabase.com",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            1,
+            3,
+            3
+          ],
+          "pass_number": 2,
+          "outcome": "The citation does not establish the audience qualifier 'backend'."
+        }
+      ],
+      "limitations": [
+        "https://supabase.com/team — Page returned HTTP 404.",
+        "Search and site evidence did not establish additional company leadership."
+      ],
+      "usage": {
+        "model": "openai/gpt-oss-120b",
+        "attempts": [
+          {
+            "provider": "groq",
+            "status": "HTTP 429",
+            "elapsed_seconds": 0.21,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 200",
+            "elapsed_seconds": 1.581,
+            "retry": true,
+            "input_tokens": 2356,
+            "output_tokens": 438,
+            "total_tokens": 2794,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "tavily",
+            "status": "HTTP 200",
+            "elapsed_seconds": 0.427,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": 1
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 429",
+            "elapsed_seconds": 0.075,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 200",
+            "elapsed_seconds": 2.098,
+            "retry": true,
+            "input_tokens": 3382,
+            "output_tokens": 651,
+            "total_tokens": 4033,
+            "cached_input_tokens": null,
+            "search_credits": null
+          }
+        ],
+        "reserved_token_budget": 55886,
+        "pricing": {
+          "input_per_million": 0.33,
+          "cached_input_per_million": 0.17,
+          "output_per_million": 0.71,
+          "currency": "USD",
+          "checked": "2026-12-18",
+          "source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+          "basis": "Public list price. Unknown cached tokens use the uncached rate."
+        },
+        "search_pricing": {
+          "per_credit": 0.008,
+          "currency": "USD",
+          "basis": "Tavily pay-as-you-go",
+          "source": "https://docs.tavily.com/documentation/api-credits",
+          "checked": "2026-12-18"
+        },
+        "billing_plans": {
+          "groq": "free",
+          "tavily": "free"
+        },
+        "totals": {
+          "groq_calls": 4,
+          "groq_retries": 2,
+          "reported_input_tokens": 5738,
+          "reported_output_tokens": 1089,
+          "reported_total_tokens": 6827,
+          "reported_cached_input_tokens": null,
+          "groq_calls_with_unknown_usage": 2,
+          "list_price_estimate_usd": 0.00266673,
+          "list_price_estimate_partial": true,
+          "free_plan_groq_charge_usd": 0,
+          "search_calls": 1,
+          "search_retries": 0,
+          "reported_search_credits": 1,
+          "search_list_price_estimate_usd": 0.008,
+          "search_calls_with_unknown_usage": 0,
+          "free_plan_search_charge_usd": 0
+        }
+      },
+      "started_at": "2026-12-18T08:15:01.005394Z",
+      "finished_at": "2026-12-18T08:15:48.399868Z",
+      "elapsed_seconds": 47.4,
+      "status": "partial",
+      "counts": {
+        "pages": 5,
+        "contacts": 5,
+        "leaders": 0,
+        "linkedin_profiles": 0
+      }
+    },
+    {
+      "domain": "vapi.ai",
+      "sources": [
+        {
+          "url": "https://vapi.ai/",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "source_type": "website",
+          "publisher": "vapi.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://vapi.ai/sales",
+          "title": "Contact Sales - VAPI",
+          "source_type": "website",
+          "publisher": "vapi.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://vapi.ai/pricing",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "source_type": "website",
+          "publisher": "vapi.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://vapi.ai/platform",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "source_type": "website",
+          "publisher": "vapi.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://www.lindy.ai/blog/vapi-ai",
+          "title": "What is Vapi AI? Review, Pricing & Real Call Costs in 2026",
+          "source_type": "search",
+          "publisher": "lindy.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://getlatka.com/companies/vapi.ai",
+          "title": "Vapi Revenue 2025: $8M, $500M Valuation",
+          "source_type": "search",
+          "publisher": "getlatka.com",
+          "original_url": "https://ai.g2.com/event_tracking/external_clicks?label=news_article&token=eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaXRvZEhSd2N6b3ZMMmRsZEd4aGRHdGhMbU52YlM5amIyMXdZVzVwWlhNdmRtRndhUzVoYVFZNkJrVlUiLCJleHAiOm51bGwsInB1ciI6ImV4dGVybmFsX2NsaWNrX3JlZGlyZWN0In19--9c65c0f1e93858ea8f64dec83ac6a168f2c6dc1f"
+        },
+        {
+          "url": "https://www.everydev.ai/developers/vapi",
+          "title": "Vapi - 1 AI Tool | EveryDev.ai",
+          "source_type": "search",
+          "publisher": "everydev.ai",
+          "original_url": null
+        },
+        {
+          "url": "https://www.rayaadvisory.com/top-50-ai-founders-2026/vapi-ai",
+          "title": "Vapi AI - Top 50 AI Founders of 2026 by Raya Advisory",
+          "source_type": "search",
+          "publisher": "rayaadvisory.com",
+          "original_url": null
+        }
+      ],
+      "company": {
+        "identity": {
+          "display_name": "Vapi",
+          "aliases": [
+            "Vapi",
+            "VAPI"
+          ],
+          "evidence": [
+            {
+              "source_url": "https://vapi.ai/",
+              "quote": "Vapi",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            {
+              "source_url": "https://vapi.ai/sales",
+              "quote": "VAPI",
+              "section": null,
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            }
+          ]
+        },
+        "overview": {
+          "product": {
+            "text": "Vapi provides a platform that lets builders build, deploy, and improve voice agents quickly.",
+            "evidence": {
+              "source_url": "https://vapi.ai/",
+              "quote": "Your agents, your rules. Build, deploy, and improve voice agents as fast as you ship.\nGet started",
+              "section": "Voice agents for builders",
+              "source_type": "website",
+              "publisher": "vapi.ai",
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          "capabilities": {
+            "text": "The platform offers ultra-low latency, natural-conversation ability, and live-call tooling with data access.",
+            "evidence": {
+              "source_url": "https://vapi.ai/platform",
+              "quote": "Ultra low latency\nNatural conversation ability\nLive call tool & data access\nCustom model support",
+              "section": "Build voice agents that scale / Built for developers, ready for business.",
+              "source_type": "website",
+              "publisher": "vapi.ai",
+              "original_url": null,
+              "feature_scope": null
+            }
+          },
+          "text": "Vapi provides a platform that lets builders build, deploy, and improve voice agents quickly. The platform offers ultra-low latency, natural-conversation ability, and live-call tooling with data access."
+        },
+        "overview_fragments": [],
+        "target_audience": {
+          "text": "Full API access for developers. A powerful UI for everyone else.",
+          "evidence": {
+            "source_url": "https://vapi.ai/platform",
+            "quote": "Full API access for developers. A powerful UI for everyone else.",
+            "section": "Build voice agents that scale / Built for developers, ready for business.",
+            "source_type": "website",
+            "publisher": null,
+            "original_url": null,
+            "feature_scope": null
+          },
+          "inferred": false,
+          "scope": "company",
+          "scope_label": null
+        },
+        "audience_segments": [
+          {
+            "text": "Full API access for developers. A powerful UI for everyone else.",
+            "evidence": {
+              "source_url": "https://vapi.ai/platform",
+              "quote": "Full API access for developers. A powerful UI for everyone else.",
+              "section": "Build voice agents that scale / Built for developers, ready for business.",
+              "source_type": "website",
+              "publisher": null,
+              "original_url": null,
+              "feature_scope": null
+            },
+            "inferred": false,
+            "scope": "company",
+            "scope_label": null
+          }
+        ],
+        "contacts": [],
+        "leadership": [],
+        "confidence": {
+          "score": 0.43,
+          "evidence_quality": 0.9,
+          "field_completeness": 0.5,
+          "retrieval_quality": 0.64,
+          "missing_fields": [
+            "contacts",
+            "leadership"
+          ],
+          "explanation": "Core field completeness × (85% evidence strength + 15% retrieval quality). 2 of 4 core fields supported across 4 website pages. 3 recorded retrieval limitations. Evidence strength weights source type and attribution checks."
+        }
+      },
+      "error": null,
+      "warnings": [
+        "Company leadership could not be verified."
+      ],
+      "actions": [
+        {
+          "kind": "page",
+          "target": "https://vapi.ai/",
+          "reason": "Read the homepage and discover company links.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://vapi.ai/sales",
+          "reason": "Follow a discovered link for early contacts evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://vapi.ai/pricing",
+          "reason": "Follow a discovered link for early audience evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "page",
+          "target": "https://vapi.ai/platform",
+          "reason": "Follow a discovered link for early overview evidence.",
+          "outcome": "retrieved"
+        },
+        {
+          "kind": "extract",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Assess which fields are supported by the initial pages.",
+          "outcome": "validated fields merged"
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 1.",
+          "outcome": "The overview lacked two substantive claims supported by their citations."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 1.",
+          "outcome": "The audience description did not pass the evidence check."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 1.",
+          "outcome": "A proposed leader was omitted because the company association was unverified."
+        },
+        {
+          "kind": "audience",
+          "target": "https://vapi.ai/platform",
+          "reason": "Collect audience segments with their original scope.",
+          "outcome": "1 supported segment(s) retained"
+        },
+        {
+          "kind": "page",
+          "target": "https://vapi.ai/about",
+          "reason": "Try a bounded fallback path. Reassess missing or incomplete overview evidence.",
+          "outcome": "Page returned HTTP 404."
+        },
+        {
+          "kind": "page",
+          "target": "https://vapi.ai/team",
+          "reason": "Try a bounded fallback path. Reassess missing or incomplete leadership evidence.",
+          "outcome": "Page returned HTTP 404."
+        },
+        {
+          "kind": "search",
+          "target": "\"vapi\" \"vapi.ai\" founders executive leadership",
+          "reason": "Find founder or leadership evidence absent from the first-party extraction.",
+          "outcome": "4 search records"
+        },
+        {
+          "kind": "extract",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Validate added pages and search corroboration against unresolved fields.",
+          "outcome": "validated fields merged"
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "The audience description did not pass the evidence check."
+        },
+        {
+          "kind": "review",
+          "target": "openai/gpt-oss-120b",
+          "reason": "Extraction pass 2.",
+          "outcome": "A proposed leader was omitted because the company association was unverified."
+        },
+        {
+          "kind": "stop",
+          "target": "vapi.ai",
+          "reason": "No further useful action within this run",
+          "outcome": "partial"
+        }
+      ],
+      "claim_reviews": [
+        {
+          "field": "product",
+          "proposed_text": "Vapi is a platform that lets builders create, deploy, and improve voice AI agents quickly.",
+          "evidence": {
+            "source_url": "https://vapi.ai/",
+            "quote": "for builders\nYour agents, your rules. Build, deploy, and improve voice agents as fast as you ship.\nGet started",
+            "section": "Voice agents for builders",
+            "source_type": "website",
+            "publisher": "vapi.ai",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            1,
+            3,
+            5
+          ],
+          "pass_number": 1,
+          "outcome": "The citation does not cover all parts of the claim."
+        },
+        {
+          "field": "capabilities",
+          "proposed_text": "The platform provides orchestration, real‑time monitoring, and enterprise‑grade configurability so agents can scale.",
+          "evidence": null,
+          "line_reference": [
+            1,
+            24,
+            27
+          ],
+          "pass_number": 1,
+          "outcome": "The reference does not resolve to a first-party citation."
+        },
+        {
+          "field": "audience",
+          "proposed_text": "Vapi is built for developers who want to create voice agents for business use.",
+          "evidence": null,
+          "line_reference": [
+            1,
+            9,
+            10
+          ],
+          "pass_number": 1,
+          "outcome": "The reference does not resolve to a first-party citation."
+        },
+        {
+          "field": "product",
+          "proposed_text": "Vapi provides a platform that lets builders build, deploy, and improve voice agents quickly, enabling them to create voice AI agents for various use cases.",
+          "evidence": {
+            "source_url": "https://vapi.ai/",
+            "quote": "Your agents, your rules. Build, deploy, and improve voice agents as fast as you ship.\nGet started",
+            "section": "Voice agents for builders",
+            "source_type": "website",
+            "publisher": "vapi.ai",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            1,
+            4,
+            5
+          ],
+          "pass_number": 2,
+          "outcome": "Retained a revalidated subset. Original check: The citation does not cover all parts of the claim."
+        },
+        {
+          "field": "capabilities",
+          "proposed_text": "The platform offers ultra‑low latency, natural‑conversation ability, and live‑call tooling with data access, allowing agents to respond instantly and handle calls with rich analytics.",
+          "evidence": {
+            "source_url": "https://vapi.ai/platform",
+            "quote": "Ultra low latency\nNatural conversation ability\nLive call tool & data access\nCustom model support",
+            "section": "Build voice agents that scale / Built for developers, ready for business.",
+            "source_type": "website",
+            "publisher": "vapi.ai",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            4,
+            10,
+            13
+          ],
+          "pass_number": 2,
+          "outcome": "Retained a concise subset covered by the citation."
+        },
+        {
+          "field": "audience",
+          "proposed_text": "Vapi is built for developers and enterprises, targeting teams that need a developer‑first voice AI solution.",
+          "evidence": {
+            "source_url": "https://vapi.ai/platform",
+            "quote": "Built for developers, ready for business.\nUltra low latency",
+            "section": "Build voice agents that scale / Built for developers, ready for business.",
+            "source_type": "website",
+            "publisher": "vapi.ai",
+            "original_url": null,
+            "feature_scope": null
+          },
+          "line_reference": [
+            4,
+            9,
+            10
+          ],
+          "pass_number": 2,
+          "outcome": "The proposal needs a named audience and a concrete task."
+        }
+      ],
+      "limitations": [
+        "https://vapi.ai/about — Page returned HTTP 404.",
+        "https://vapi.ai/team — Page returned HTTP 404.",
+        "Search and site evidence did not establish additional company leadership."
+      ],
+      "usage": {
+        "model": "openai/gpt-oss-120b",
+        "attempts": [
+          {
+            "provider": "groq",
+            "status": "HTTP 429",
+            "elapsed_seconds": 0.188,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 200",
+            "elapsed_seconds": 1.187,
+            "retry": true,
+            "input_tokens": 2432,
+            "output_tokens": 389,
+            "total_tokens": 2821,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "tavily",
+            "status": "HTTP 200",
+            "elapsed_seconds": 1.827,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": 1
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 429",
+            "elapsed_seconds": 0.081,
+            "retry": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "total_tokens": null,
+            "cached_input_tokens": null,
+            "search_credits": null
+          },
+          {
+            "provider": "groq",
+            "status": "HTTP 200",
+            "elapsed_seconds": 2.088,
+            "retry": true,
+            "input_tokens": 3390,
+            "output_tokens": 676,
+            "total_tokens": 4066,
+            "cached_input_tokens": 768,
+            "search_credits": null
+          }
+        ],
+        "reserved_token_budget": 56626,
+        "pricing": {
+          "input_per_million": 0.33,
+          "cached_input_per_million": 0.17,
+          "output_per_million": 0.71,
+          "currency": "USD",
+          "checked": "2026-12-18",
+          "source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+          "basis": "Public list price. Unknown cached tokens use the uncached rate."
+        },
+        "search_pricing": {
+          "per_credit": 0.008,
+          "currency": "USD",
+          "basis": "Tavily pay-as-you-go",
+          "source": "https://docs.tavily.com/documentation/api-credits",
+          "checked": "2026-12-18"
+        },
+        "billing_plans": {
+          "groq": "free",
+          "tavily": "free"
+        },
+        "totals": {
+          "groq_calls": 4,
+          "groq_retries": 2,
+          "reported_input_tokens": 5822,
+          "reported_output_tokens": 1065,
+          "reported_total_tokens": 6887,
+          "reported_cached_input_tokens": 768,
+          "groq_calls_with_unknown_usage": 2,
+          "list_price_estimate_usd": 0.00255453,
+          "list_price_estimate_partial": true,
+          "free_plan_groq_charge_usd": 0,
+          "search_calls": 1,
+          "search_retries": 0,
+          "reported_search_credits": 1,
+          "search_list_price_estimate_usd": 0.008,
+          "search_calls_with_unknown_usage": 0,
+          "free_plan_search_charge_usd": 0
+        }
+      },
+      "started_at": "2026-12-18T08:15:48.426606Z",
+      "finished_at": "2026-12-18T08:16:40.111061Z",
+      "elapsed_seconds": 51.69,
+      "status": "partial",
+      "counts": {
+        "pages": 4,
+        "contacts": 0,
+        "leaders": 0,
+        "linkedin_profiles": 0
+      }
+    }
+  ],
+  "summary": {
+    "domains": 3,
+    "pending": 0,
+    "completed": 0,
+    "partial": 3,
+    "failed": 0,
+    "pages": 15,
+    "contacts": 8,
+    "leaders": 1,
+    "linkedin_profiles": 0
+  }
+}
