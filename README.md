@@ -52,7 +52,15 @@ The confidence score ranges from 0 to 1. It multiplies core field completeness b
 
 ## Sample output
 
-[examples/output.json](examples/output.json) contains a live export for `postman.com`, `supabase.com`, and `vapi.ai`. Run `28ba1b5cc4764d58afaea7679d39d346` used Groq GPT-OSS 120B and Tavily. The export records partial results and preserves unknown fields. It predates later changes to leadership discovery.
+[examples/output.json](examples/output.json) is the original CLI export from run `5424a67041d3419db3325ce779e30bbb`, completed on December 18, 2026 at 12:08 UTC. It used `openai/gpt-oss-120b` and Tavily. The recorded runtime fingerprint matches the source in commit `50ac26c`.
+
+| Domain | Pages | Public emails | Leaders | LinkedIn profiles |
+| --- | ---: | ---: | ---: | ---: |
+| postman.com | 6 | 2 | 1 | 1 |
+| supabase.com | 6 | 5 | 2 | 1 |
+| vapi.ai | 7 | 1 | 2 | 0 |
+
+All three domains returned cited overviews and audiences. The export preserves the partial statuses, Vapi's About-page 404, and three Groq rate limits and retries. The run did not establish current leadership or resolve every LinkedIn profile.
 
 ## Tests
 
