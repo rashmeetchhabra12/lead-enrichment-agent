@@ -73,10 +73,7 @@ Sources:
 - https://www.agensi.io/docs/packaging
 - https://www.agensi.io/docs/tools-in-skills
 
-The agensi-skill/ folder is an initial portable, instructions-only draft. Exact matching tool IDs,
-actual argument and response schemas, title availability, spend approvals and output quality require
-testing inside a connected Agensi agent. The draft uses names and provider as documented, but is
-not a production-ready or submitted listing. The skill contains no credentials and uses no hosted
+The agensi-skill/ folder is a portable draft with an optional offline quote-integrity validator. The creator confirmed three exact IDs (tavily.web.map, tavily:extract, tavily.web.search) and input schemas using Codex catalogue discovery. The skill uses these IDs and explicit request limits. Response schemas, actual charges, title availability and output quality still require a live, approved test. Four local assertion checks passed for the quote validator (valid, fabricated quote, absent email, missing role/profile evidence). It is not a production-ready or submitted listing. See agensi-skill/references/tool-inputs.md for the first live test. The skill contains no credentials and uses no hosted
 FastAPI service. It is limited to legitimate public business research. Confirm commercial rights in
 the original project before publishing; this branch is not a publication to the marketplace.
 
