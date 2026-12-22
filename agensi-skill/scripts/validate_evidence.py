@@ -1,5 +1,6 @@
 """Offline quote integrity check; reads one JSON envelope from stdin, no network."""
 import json
+from datetime import date
 import re
 import sys
 from urllib.parse import urlsplit
@@ -40,6 +41,9 @@ def validate(envelope):
             return False
         return True
 
+    if not records:
+        return ["Expected at least one record."]
+
     for index, record in enumerate(records):
         p = f"records[{index}]"
         if not isinstance(record, dict):
@@ -78,7 +82,29 @@ def validate(envelope):
                 else:
                     if item.get("relationship") == "current" and not item.get("role"):
                         errors.append(f"{path}: current leadership requires a role")
+                    if item.get("evidence_date") is not None:
+                        event_date = item["evidence_date"]
+                        if check(event_date, path + ".evidence_date"):
+                            try:
+                                value = event_date.get("date")
+                                if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+                                    raise ValueError("Expected YYYY-MM-DD")
+                                date.fromisoformat(value)
+                            except ValueError:
+                                errors.append(f"{path}.evidence_date: invalid ISO date")
+                            if not isinstance(event_date.get("inferred"), bool):
+                                errors.append(f"{path}.evidence_date: inferred must be boolean")
                     if item.get("linkedin_url"):
+                        link = item["linkedin_url"]
+                        try:
+                            parts = urlsplit(link)
+                            valid = (parts.scheme == "https" and parts.hostname in
+                                     ("linkedin.com", "www.linkedin.com") and
+                                     parts.path.startswith("/in/") and not parts.username)
+                        except (ValueError, TypeError, AttributeError):
+                            valid = False
+                        if not valid:
+                            errors.append(f"{path}: invalid individual LinkedIn URL")
                         check(item.get("profile_evidence"), path + ".profile_evidence")
     return errors
 
