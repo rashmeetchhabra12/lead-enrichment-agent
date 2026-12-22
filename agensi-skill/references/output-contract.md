@@ -10,6 +10,6 @@ Return one record per domain with:
 - field_status: product, capabilities, target_audience, public_business_contacts, current_leadership and linkedin, each supported/partial/unavailable
 - limitations: list of specific missing fields, conflicts, inaccessible pages or exhausted budgets
 - tool_usage: tool names, actual calls and reported charges; unknown if not reported
-- status: completed/partial/failed
+- status: completed/partial/failed; completed requires all requested fields supported, partial means some are unresolved, failed means no usable evidence
 
-A non-null claim must have an actual quotation and source URL from retrieved content. A source reference is not a guarantee that the source is true. Label audience inference explicitly. Evidence date is distinct from current-role status; for an inferred year disclose the inference and cite the exact evidence. Verify date quotations as well as role quotations; the current offline validator does not check the optional evidence_date field. No numerical confidence unless independently calibrated.
+A non-null claim must have an actual quotation and source URL from retrieved content. A source reference is not a guarantee that the source is true. Label audience inference explicitly. Evidence date is distinct from current-role status; for an inferred year disclose the inference and cite the exact evidence. Verify date quotations as well as role quotations; the offline validator checks date-quote presence and ISO date format, not whether the year or tenure interpretation follows from that quote. No numerical confidence unless independently calibrated.
