@@ -80,3 +80,7 @@ the original project before publishing; this branch is not a publication to the 
 To package only after live checks: zip the contents of agensi-skill (SKILL.md at ZIP root),
 attach each of the three listed tools in Creator Studio and verify the tool list. Do not zip the
 entire development repo, local .env, model caches or dependencies.
+
+## First live retrieval smoke test (creator-reported)
+
+Supabase: Map succeeded with 2 URLs at $0.0021; Extract succeeded on both at $0.0042; total $0.0063. The account balance was reported as $0.9837 afterward. The returned pages were the homepage and privacy notice; product, capabilities, inferred audience and privacy inbox were obtained, but sales/support contacts and leadership/LinkedIn remained unavailable. Output was partial. The bundled validator reportedly passed against full retrieved Markdown (exit 0, zero errors), which establishes quote integrity for the submitted record, not semantic accuracy. No live Search was run. Sparse Map output and the full Extract data_file format are now handled explicitly in the skill instructions. Next: paid, approved targeted leadership search, optionally extract supporting pages, then test additional domains before release.
